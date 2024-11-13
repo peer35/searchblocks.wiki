@@ -150,26 +150,26 @@ By adding the email address to a config file `config/initializers/admins.rb` the
 Rails.application.config.x.admin_users_email=['someuser@gmail.com','otheruser@vu.nl']
 ```
 
-Edit and delete links are shown next to the record:
-![[Pasted image 20241113131515.png]]
+- Edit and delete links are shown next to the record:
+<img width="1237" alt="Pasted image 20241113131515" src="https://github.com/user-attachments/assets/f4c0735b-17fa-4d20-938c-28010b03d3a7">
 
-Clicking Edit takes you to the form:
-![[Pasted image 20241113131720.png]]
+- Clicking Edit takes you to the form:
+<img width="1237" alt="Pasted image 20241113131720" src="https://github.com/user-attachments/assets/925a741f-5fb1-45a3-a0f0-a0a401e9bf0e">
 
-Blocks can be edited, added or removed:
-![[Pasted image 20241113131818.png]]
+- Blocks can be edited, added or removed:
+<img width="1237" alt="Pasted image 20241113131818" src="https://github.com/user-attachments/assets/b1811175-2c13-4444-b869-67e5a94c9263">
 
-Other multi-valued fields are implemented as a special select box:
-![[Pasted image 20241113131918.png]]
+- Other multi-valued fields are implemented as a special select box:
+<img width="1239" alt="Pasted image 20241113131918" src="https://github.com/user-attachments/assets/b918bb64-29fc-4b7b-84e9-1ff5a92fefe1">
 
 Versions are shown at the bottom of the page:
-![[Pasted image 20241113132105.png]]
-Open version shows the form with the previous values, click submit to revert.
+<img width="1239" alt="Pasted image 20241113132105" src="https://github.com/user-attachments/assets/7cb50b09-6da6-4d53-a8d6-1ecebc5ebc6c">
+
+"Open version" shows the form with the previous values, click submit to store it.
 
 The overview page https://blocks.bmi-online.nl/admins/ shows recently changed and deleted records.
 
 Open https://blocks.bmi-online.nl/admins/new to start a new record
-![[Pasted image 20241113132419.png]]
+<img width="1236" alt="Pasted image 20241113132419" src="https://github.com/user-attachments/assets/25354387-340f-4025-a3f5-9c6fe06a84ef">
 
 Note the form is implemented in https://github.com/peer35/searchblocks/tree/master/app/views/admins and https://github.com/peer35/searchblocks/blob/master/app/controllers/admins_controller.rb
-
