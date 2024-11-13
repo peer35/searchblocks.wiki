@@ -6,9 +6,7 @@ The website runs in Docker on a virtual server on the VU campus running Ubuntu. 
 
 - `solr` a SOLR 8 instance, https://hub.docker.com/_/solr. Note: to keep memory usage down this also runs the cores of 2 other Blacklight sites running on the same server.
 
-- `searchblocks-app` runs the Ruby on  Rails app. Built from https://github.com/peer35/searchblocks/blob/master/Dockerfile.
-
-- `searchblocks` is exposed to the internet by proxying via nginx
+- `searchblocks-app` runs the Ruby on  Rails app. Built from https://github.com/peer35/searchblocks/blob/master/Dockerfile. `searchblocks-app` is exposed to the internet by proxying via nginx
 
   
 Relevant docker-compose:
