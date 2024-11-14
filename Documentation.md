@@ -4,7 +4,7 @@ The website runs in Docker on a virtual server on the VU campus running Ubuntu. 
 
 - `searchblocks-db` a PostgreSQL 14 database, https://hub.docker.com/_/postgres. This contains the tables used by Blacklight and the ActiveRecord store for the admin pages.
 
-- `solr` a SOLR 8 instance, https://hub.docker.com/_/solr. Note: to keep memory usage down this also runs the cores of 2 other Blacklight sites running on the same server.
+- `solr` a SOLR 8 instance, https://hub.docker.com/_/solr. Note: to keep memory usage down this also runs the cores of 2 other Blacklight sites running on the same server. The SOLR instance is not, and should not be, directly exposed to the internet.
 
 - `searchblocks-app` runs the Ruby on  Rails app. Built from https://github.com/peer35/searchblocks/blob/master/Dockerfile. `searchblocks-app` is exposed to the internet by proxying via nginx
 
